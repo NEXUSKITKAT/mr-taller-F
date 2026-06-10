@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accesorios en stock — M&R Taller Valencia. Cascos, ropa, guantes y equipamiento.">
+  <title>Accesorios — M&R</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+  <div class="acceso-bar" role="banner" aria-label="Acceso empleados">
+    <div class="container">
+      <div class="acceso-bar__inner">
+        <span class="acceso-bar__text">Área privada</span>
+        <a href="index.html" class="acceso-bar__link">¿Eres empleado? → Acceder</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          <img src="logo.png" alt="Logo M&R" class="nav__logo-img">
+        </a>
+        <ul class="nav__menu">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="taller.html" class="nav__link">Taller</a></li>
+          <li><a href="concesionario.html" class="nav__link">Concesionario</a></li>
+          <li><a href="accesorios.html" class="nav__link nav__link--active">Accesorios</a></li>
+          <li><a href="index.html#quienes-somos" class="nav__link">Quiénes somos</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar cita</a>
+          <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html" class="breadcrumb__item">Inicio</a>
+          <span class="breadcrumb__sep" aria-hidden="true">/</span>
+          <span class="breadcrumb__item breadcrumb__item--active">Accesorios</span>
+        </nav>
+        <p class="page-header__eyebrow">Tienda</p>
+        <h1 class="page-header__title">Accesorios<br><span style="color:var(--color-white)">en stock</span></h1>
+        <p class="page-header__desc">Más de 2.000 referencias disponibles. Cascos, ropa técnica, guantes, botas y mucho más.</p>
+      </div>
+    </header>
+
+    <!-- CATEGORÍAS -->
+    <section style="padding: 60px 0;" aria-labelledby="categorias-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="categorias-title">
+          Categorías
+        </h2>
+
+        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:32px; margin-bottom:64px;">
+
+          <button class="nav-block reveal" style="text-align:center; padding:28px 16px;" onclick="filtrarCat(this,'cascos')" data-cat="cascos">
+            <span class="nav-block__icon" aria-hidden="true">🎩</span>
+            <span class="nav-block__title" style="font-size:1rem; display:block;">Cascos</span>
+          </button>
+
+          <button class="nav-block reveal reveal--delay-1" style="text-align:center; padding:28px 16px;" onclick="filtrarCat(this,'ropa')" data-cat="ropa">
+            <span class="nav-block__icon" aria-hidden="true">🧥</span>
+            <span class="nav-block__title" style="font-size:1rem; display:block;">Ropa</span>
+          </button>
+
+          <button class="nav-block reveal reveal--delay-2" style="text-align:center; padding:28px 16px;" onclick="filtrarCat(this,'guantes')" data-cat="guantes">
+            <span class="nav-block__icon" aria-hidden="true">🧤</span>
+            <span class="nav-block__title" style="font-size:1rem; display:block;">Guantes</span>
+          </button>
+
+          <button class="nav-block reveal reveal--delay-3" style="text-align:center; padding:28px 16px;" onclick="filtrarCat(this,'otros')" data-cat="otros">
+            <span class="nav-block__icon" aria-hidden="true">🛠️</span>
+            <span class="nav-block__title" style="font-size:1rem; display:block;">Otros</span>
+          </button>
+
+        </div>
+
+        <!-- PRODUCTOS -->
+        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(260px,1fr)); gap:24px;" id="grid-accesorios">
+
+          <article class="card reveal" data-cat="cascos">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1611004061856-ccc3cbe944b2?w=600&q=80" alt="Casco Shoei GT-Air" class="card__image" loading="lazy">
+              <span class="card__badge">En stock</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Shoei GT-Air II</h3>
+              <p class="card__subtitle">Casco integral · Tallas XS–XL · 4 colores</p>
+              <p class="card__price">549 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-1" data-cat="cascos">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1627530980937-b8721b91506a?w=600&q=80" alt="Casco HJC" class="card__image" loading="lazy">
+              <span class="card__badge">En stock</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">HJC i71</h3>
+              <p class="card__subtitle">Casco integral · Tallas S–XXL</p>
+              <p class="card__price">179 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-2" data-cat="ropa">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1591637305338-647472624b6c?w=600&q=80" alt="Chaqueta Alpinestars" class="card__image" loading="lazy">
+              <span class="card__badge card__badge--green">Novedad</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Alpinestars T-SP5</h3>
+              <p class="card__subtitle">Chaqueta textile · Airbag compatible</p>
+              <p class="card__price">329 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="ropa">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1582014236774-8707473e2f37?w=600&q=80" alt="Pantalón moto" class="card__image" loading="lazy">
+              <span class="card__badge">En stock</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Dainese Drake Air</h3>
+              <p class="card__subtitle">Pantalón jeans · Nivel AA · Protecciones D3O</p>
+              <p class="card__price">219 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-1" data-cat="guantes">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1642850470069-769d2dcc85f8?w=600&q=80" alt="Guantes Five" class="card__image" loading="lazy">
+              <span class="card__badge">En stock</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Five Globe Evo</h3>
+              <p class="card__subtitle">Guantes verano · Táctil · Tallas S–3XL</p>
+              <p class="card__price">89 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-2" data-cat="otros">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1605669226801-86285dacf048?w=600&q=80" alt="Antirrobo Kryptonite" class="card__image" loading="lazy">
+              <span class="card__badge">En stock</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Kryptonite Evolution</h3>
+              <p class="card__subtitle">Candado cadena · Nivel 10 · 120cm</p>
+              <p class="card__price">149 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="otros">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1605309339511-eb08e60c216c?w=600&q=80" alt="Intercomunicador Cardo" class="card__image" loading="lazy">
+              <span class="card__badge card__badge--green">Top ventas</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Cardo Packtalk Edge</h3>
+              <p class="card__subtitle">Intercomunicador Bluetooth · HD · 1600m</p>
+              <p class="card__price">279 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-1" data-cat="guantes">
+            <div class="card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1677751808418-47e3ce898fe5?w=600&q=80" alt="Guantes invierno" class="card__image" loading="lazy">
+              <span class="card__badge">En stock</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Alpinestars Cascade</h3>
+              <p class="card__subtitle">Guantes invierno · Impermeable · Calefactable</p>
+              <p class="card__price">139 €</p>
+              <div class="card__footer">
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-logo"><img src="logo.png" alt="Logo M&R" class="footer__brand-logo-img"></div>
+          <p class="footer__desc">Tu taller y concesionario de confianza en Valencia.</p>
+        </div>
+        <nav aria-label="Taller"><p class="footer__col-title">Taller</p><ul class="footer__links"><li><a href="taller.html" class="footer__link">Servicios</a></li></ul></nav>
+        <nav aria-label="Concesionario"><p class="footer__col-title">Concesionario</p><ul class="footer__links"><li><a href="motos-nuevas.html" class="footer__link">Nuevas</a></li><li><a href="motos-segunda-mano.html" class="footer__link">Segunda mano</a></li></ul></nav>
+        <div><p class="footer__col-title">Contacto</p><ul class="footer__links"><li><span class="footer__link">📍 Av. Constitució, 14 — Valencia</span></li><li><a href="tel:+34961234567" class="footer__link">📞 +34 961 234 567</a></li><li><a href="mailto:info@mr-taller.es" class="footer__link">✉️ info@mr-taller.es</a></li></ul></div>
+      </div>
+      <div class="footer__bottom"><p class="footer__copy">&copy; 2025 <span>M&amp;R Taller</span>.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function filtrarCat(btn, cat) {
+      document.querySelectorAll('[data-cat]').forEach(el => {
+        if (el.tagName === 'BUTTON') {
+          el.style.borderColor = '';
+        }
+      });
+      btn.style.borderColor = 'var(--color-red)';
+
+      document.querySelectorAll('#grid-accesorios .card').forEach(card => {
+        if (cat === 'todas' || card.dataset.cat === cat) {
+          card.style.display = '';
+          card.style.animation = 'fadeInUp 0.4s ease both';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

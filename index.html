@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="M&R Taller y Concesionario de Motos — Tu taller de confianza en Valencia.">
+  <title>M&R — Taller &amp; Concesionario de Motos</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+  <!-- Barra acceso empleado -->
+  <div class="acceso-bar" role="banner" aria-label="Acceso empleados">
+    <div class="container">
+      <div class="acceso-bar__inner">
+        <span class="acceso-bar__text">Área privada</span>
+        <button class="acceso-bar__link" id="btn-acceso" aria-haspopup="dialog">
+          ¿Eres empleado? → Acceder
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+
+        <a href="index.html" class="nav__logo" aria-label="M&R — Ir al inicio">
+          <img src="logo.png" alt="Logo M&R" class="nav__logo-img">
+        </a>
+
+        <ul class="nav__menu">
+          <li><a href="index.html" class="nav__link nav__link--active">Inicio</a></li>
+          <li><a href="taller.html" class="nav__link">Taller</a></li>
+          <li><a href="concesionario.html" class="nav__link">Concesionario</a></li>
+          <li><a href="accesorios.html" class="nav__link">Accesorios</a></li>
+          <li><a href="index.html#quienes-somos" class="nav__link">Quiénes somos</a></li>
+        </ul>
+
+        <div class="nav__actions">
+          <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar cita</a>
+          <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ========================
+         HERO
+         ======================== -->
+    <section class="hero" aria-label="Sección principal">
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80"
+          alt="Taller de motos M&R"
+          class="hero__bg-img"
+          loading="eager"
+        >
+        <div class="hero__bg-overlay"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Taller &amp; Concesionario</span>
+          <h1 class="hero__title">
+            Tu moto,
+            <span class="hero__title--red">nuestra pasión</span>
+          </h1>
+          <p class="hero__description">
+            Más de 20 años de experiencia en el sector de la moto. Servicio técnico oficial, compra-venta de nuevas y segunda mano, y todo lo que necesitas para rodar.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px;">
+            <span style="display:inline-flex; align-items:center; gap:6px; background:rgba(0,232,0,0.12); border:1px solid var(--color-green); color:var(--color-green); padding:6px 14px; border-radius:4px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">
+              <span>✓</span> Servicio técnico oficial
+            </span>
+            <span style="display:inline-flex; align-items:center; gap:6px; background:rgba(0,232,0,0.12); border:1px solid var(--color-green); color:var(--color-green); padding:6px 14px; border-radius:4px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">
+              <span>✓</span> +20 años de experiencia
+            </span>
+            <span style="display:inline-flex; align-items:center; gap:6px; background:rgba(0,232,0,0.12); border:1px solid var(--color-green); color:var(--color-green); padding:6px 14px; border-radius:4px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">
+              <span>✓</span> Garantía incluida
+            </span>
+          </div>
+          <div class="hero__actions">
+            <a href="taller.html#reservar" class="btn btn--primary btn--lg">Reservar cita</a>
+            <a href="concesionario.html" class="btn btn--outline btn--lg">Ver motos</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ========================
+         BLOQUES DE NAVEGACIÓN
+         ======================== -->
+    <section class="section-nav" aria-labelledby="servicios-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="servicios-title">Nuestros servicios</h2>
+        <div class="section-nav__grid">
+
+          <a href="taller.html" class="nav-block nav-block--taller reveal">
+            <span class="nav-block__icon" aria-hidden="true">🔧</span>
+            <h3 class="nav-block__title">Taller</h3>
+            <p class="nav-block__desc">Reparación, mantenimiento y revisiones oficiales. Pide tu cita online y te atendemos sin esperas.</p>
+            <span style="display:inline-block; margin-top:8px; color:var(--color-green); font-size:0.75rem; font-weight:700; letter-spacing:0.08em;">● Cita online disponible</span>
+            <span class="nav-block__arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="concesionario.html" class="nav-block nav-block--concesionario reveal reveal--delay-1">
+            <span class="nav-block__icon" aria-hidden="true">🏍️</span>
+            <h3 class="nav-block__title">Concesionario</h3>
+            <p class="nav-block__desc">Motos nuevas de las mejores marcas y segunda mano revisadas con garantía. Encuentra tu próxima moto.</p>
+            <span class="nav-block__arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="accesorios.html" class="nav-block nav-block--accesorios reveal reveal--delay-2">
+            <span class="nav-block__icon" aria-hidden="true">🪖</span>
+            <h3 class="nav-block__title">Accesorios</h3>
+            <p class="nav-block__desc">Cascos, guantes, chaquetas, equipamiento técnico y todo lo que el motero necesita. Stock permanente.</p>
+            <span class="nav-block__arrow" aria-hidden="true">→</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         QUIÉNES SOMOS
+         ======================== -->
+    <section class="about" id="quienes-somos" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+
+          <div>
+            <p class="about__eyebrow reveal">Nuestra historia</p>
+            <h2 class="about__title reveal reveal--delay-1" id="about-title">
+              Quiénes<br><span style="color: var(--color-red)">somos</span>
+            </h2>
+            <p class="about__text reveal reveal--delay-2">
+              M&R nació en 2004 con una idea sencilla: crear un taller donde la moto siempre es lo primero. Fundado por Marc y Iván, dos mecánicos apasionados del motor, hemos crecido hasta convertirnos en referencia del sector en la Comunitat Valenciana.
+            </p>
+            <div class="reveal reveal--delay-2" style="display:flex; flex-direction:column; gap:8px; margin-bottom:8px;">
+              <div style="display:flex; align-items:center; gap:10px; color:var(--color-gray-200); font-size:0.9rem;">
+                <span style="color:var(--color-green); font-weight:700; flex-shrink:0;">✓</span> Técnicos certificados y diagnóstico oficial
+              </div>
+              <div style="display:flex; align-items:center; gap:10px; color:var(--color-gray-200); font-size:0.9rem;">
+                <span style="color:var(--color-green); font-weight:700; flex-shrink:0;">✓</span> Concesionario oficial de múltiples marcas
+              </div>
+              <div style="display:flex; align-items:center; gap:10px; color:var(--color-gray-200); font-size:0.9rem;">
+                <span style="color:var(--color-green); font-weight:700; flex-shrink:0;">✓</span> +2.000 referencias de accesorios en stock
+              </div>
+            </div>
+
+            <div class="about__stats reveal reveal--delay-3">
+              <div class="stat">
+                <span class="stat__number" data-target="20" data-suffix="+">0+</span>
+                <span class="stat__label">Años de experiencia</span>
+              </div>
+              <div class="stat">
+                <span class="stat__number" data-target="4800" data-suffix="+" style="color:var(--color-green)">0+</span>
+                <span class="stat__label">Clientes satisfechos</span>
+              </div>
+              <div class="stat">
+                <span class="stat__number" data-target="150" data-suffix="+">0+</span>
+                <span class="stat__label">Motos en stock</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="about__image-wrapper reveal reveal--delay-2">
+            <img
+              src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?w=900&q=80"
+              alt="Equipo de mecánicos de M&R trabajando en el taller"
+              class="about__image"
+              loading="lazy"
+            >
+            <div class="about__image-accent" aria-hidden="true"></div>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div>
+          <div class="footer__brand-logo">
+            <img src="logo.png" alt="Logo M&R" class="footer__brand-logo-img">
+          </div>
+          <p class="footer__desc">
+            Tu taller y concesionario de confianza en Valencia. Servicio técnico oficial, compra-venta y accesorios.
+          </p>
+          <nav class="footer__social" aria-label="Redes sociales">
+            <a href="#" class="footer__social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">fb</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">yt</a>
+          </nav>
+        </div>
+
+        <nav aria-label="Navegación taller">
+          <p class="footer__col-title">Taller</p>
+          <ul class="footer__links">
+            <li><a href="taller.html" class="footer__link">Servicios</a></li>
+            <li><a href="taller.html#reservar" class="footer__link">Reservar cita</a></li>
+            <li><a href="taller.html#horario" class="footer__link">Horario</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Navegación concesionario">
+          <p class="footer__col-title">Concesionario</p>
+          <ul class="footer__links">
+            <li><a href="concesionario.html" class="footer__link">Todas las motos</a></li>
+            <li><a href="motos-nuevas.html" class="footer__link">Motos nuevas</a></li>
+            <li><a href="motos-segunda-mano.html" class="footer__link">Segunda mano</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <p class="footer__col-title">Contacto</p>
+          <ul class="footer__links">
+            <li><span class="footer__link">📍 Av. Constitució, 14 — Valencia</span></li>
+            <li><a href="tel:+34961234567" class="footer__link">📞 +34 961 234 567</a></li>
+            <li><a href="mailto:info@mr-taller.es" class="footer__link">✉️ info@mr-taller.es</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2025 <span>M&amp;R Taller</span>. Todos los derechos reservados.</p>
+        <p class="footer__copy">Proyecto académico — Ivan &amp; Marc</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal acceso empleado -->
+  <div class="modal-overlay" id="modal-acceso" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal__close" id="modal-close" aria-label="Cerrar">✕</button>
+      <h2 class="modal__title" id="modal-title">Acceso <span style="color:var(--color-red)">empleados</span></h2>
+      <p class="modal__subtitle">Área privada para el equipo M&R</p>
+
+      <form class="form" id="form-acceso" novalidate>
+        <div class="form__group">
+          <label class="form__label form__label--required" for="acc-usuario">Usuario</label>
+          <input type="text" id="acc-usuario" class="form__input" placeholder="tu.nombre@mr-taller.es" required autocomplete="username">
+          <span class="form__error" aria-live="polite"></span>
+        </div>
+        <div class="form__group">
+          <label class="form__label form__label--required" for="acc-pass">Contraseña</label>
+          <input type="password" id="acc-pass" class="form__input" placeholder="••••••••" required autocomplete="current-password">
+          <span class="form__error" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width:100%; margin-top:8px;">Entrar</button>
+      </form>
+
+      <!-- Panel citas del día (simulado, visible tras login) -->
+      <section class="citas-hoy" id="panel-citas" style="display:none;" aria-labelledby="citas-title">
+        <h3 id="citas-title" style="font-size:1rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:20px; color:var(--color-white);">
+          Citas para hoy
+        </h3>
+        <div class="cita-item">
+          <span class="cita-item__hora">09:00</span>
+          <div class="cita-item__info">
+            <p class="cita-item__nombre">Carlos Martínez</p>
+            <p class="cita-item__detalle">Honda CB500F — Revisión 10.000km</p>
+          </div>
+          <span class="cita-item__estado cita-item__estado--confirmada">Confirmada</span>
+        </div>
+        <div class="cita-item">
+          <span class="cita-item__hora">10:30</span>
+          <div class="cita-item__info">
+            <p class="cita-item__nombre">Laura Pérez</p>
+            <p class="cita-item__detalle">Yamaha MT-07 — Cambio neumáticos</p>
+          </div>
+          <span class="cita-item__estado cita-item__estado--pendiente">Pendiente</span>
+        </div>
+        <div class="cita-item">
+          <span class="cita-item__hora">12:00</span>
+          <div class="cita-item__info">
+            <p class="cita-item__nombre">Sergio Gómez</p>
+            <p class="cita-item__detalle">Kawasaki Z900 — Diagnóstico motor</p>
+          </div>
+          <span class="cita-item__estado cita-item__estado--confirmada">Confirmada</span>
+        </div>
+        <div class="cita-item">
+          <span class="cita-item__hora">16:00</span>
+          <div class="cita-item__info">
+            <p class="cita-item__nombre">Ana Torres</p>
+            <p class="cita-item__detalle">KTM Duke 390 — Frenos + aceite</p>
+          </div>
+          <span class="cita-item__estado cita-item__estado--pendiente">Pendiente</span>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Simulación login empleado (demo)
+    document.getElementById('form-acceso')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const u = document.getElementById('acc-usuario').value;
+      const p = document.getElementById('acc-pass').value;
+      if (u && p) {
+        document.getElementById('form-acceso').style.display = 'none';
+        document.getElementById('panel-citas').style.display = 'block';
+      }
+    });
+  </script>
+</body>
+</html>

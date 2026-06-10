@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Taller M&R — Reserva tu cita online, revisiones y reparaciones de motos en Valencia.">
+  <title>Taller — M&R</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+  <div class="acceso-bar" role="banner" aria-label="Acceso empleados">
+    <div class="container">
+      <div class="acceso-bar__inner">
+        <span class="acceso-bar__text">Área privada</span>
+        <a href="index.html#modal-acceso" class="acceso-bar__link">¿Eres empleado? → Acceder</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          <img src="logo.png" alt="Logo M&R" class="nav__logo-img">
+        </a>
+        <ul class="nav__menu">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="taller.html" class="nav__link nav__link--active">Taller</a></li>
+          <li><a href="concesionario.html" class="nav__link">Concesionario</a></li>
+          <li><a href="accesorios.html" class="nav__link">Accesorios</a></li>
+          <li><a href="index.html#quienes-somos" class="nav__link">Quiénes somos</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="#reservar" class="btn btn--primary btn--sm">Reservar cita</a>
+          <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- CABECERA -->
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html" class="breadcrumb__item">Inicio</a>
+          <span class="breadcrumb__sep" aria-hidden="true">/</span>
+          <span class="breadcrumb__item breadcrumb__item--active">Taller</span>
+        </nav>
+        <p class="page-header__eyebrow">Servicio técnico oficial</p>
+        <h1 class="page-header__title">Taller<br><span style="color:var(--color-red)">M&amp;R</span></h1>
+        <p class="page-header__desc">Mecánicos certificados, diagnóstico profesional y piezas originales. Tu moto en las mejores manos.</p>
+      </div>
+    </header>
+
+    <!-- SERVICIOS DEL TALLER -->
+    <section style="padding: 80px 0; background: var(--color-black);" aria-labelledby="servicios-taller-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="servicios-taller-title">
+          Nuestros <span class="section-title--accent">servicios</span>
+        </h2>
+        <p style="color:var(--color-gray-200); margin-top:12px; margin-bottom:48px; max-width:550px;" class="reveal reveal--delay-1">
+          Cubrimos desde revisiones periódicas hasta reparaciones complejas. Todo con garantía y piezas originales.
+        </p>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px,1fr)); gap:20px;">
+
+          <article class="card reveal">
+            <div class="card__body">
+              <div style="font-size:2rem; margin-bottom:12px;" aria-hidden="true">🔩</div>
+              <h3 class="card__title">Revisiones periódicas</h3>
+              <p class="card__subtitle">ITV, cambio de aceite, filtros y fluidos. Según programa del fabricante.</p>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-1">
+            <div class="card__body">
+              <div style="font-size:2rem; margin-bottom:12px;" aria-hidden="true">⚙️</div>
+              <h3 class="card__title">Reparación de motor</h3>
+              <p class="card__subtitle">Diagnóstico electrónico, culata, distribución y transmisión.</p>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-2">
+            <div class="card__body">
+              <div style="font-size:2rem; margin-bottom:12px;" aria-hidden="true">🛑</div>
+              <h3 class="card__title">Neumáticos y frenos</h3>
+              <p class="card__subtitle">Montaje y equilibrado de neumáticos, revisión y cambio de frenos.</p>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-3">
+            <div class="card__body">
+              <div style="font-size:2rem; margin-bottom:12px;" aria-hidden="true">⚡</div>
+              <h3 class="card__title">Sistema eléctrico</h3>
+              <p class="card__subtitle">Diagnóstico de averías eléctricas, batería, luces y electrónica.</p>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-1">
+            <div class="card__body">
+              <div style="font-size:2rem; margin-bottom:12px;" aria-hidden="true">🔬</div>
+              <h3 class="card__title">Diagnóstico oficial</h3>
+              <p class="card__subtitle">Escáner OBD homologado para todas las marcas. Lectura y borrado de fallos.</p>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--delay-2">
+            <div class="card__body">
+              <div style="font-size:2rem; margin-bottom:12px;" aria-hidden="true">🧽</div>
+              <h3 class="card__title">Preparación &amp; tuning</h3>
+              <p class="card__subtitle">Personalización, pintura, accesorios y mejoras de rendimiento.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVAR CITA -->
+    <section id="reservar" style="padding: 80px 0; background: var(--color-gray-800);" aria-labelledby="reservar-title">
+      <div class="container">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start;">
+
+          <div>
+            <p style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.2em; color:var(--color-red); margin-bottom:12px;" class="reveal">
+              Cita online
+            </p>
+            <h2 class="section-title reveal reveal--delay-1" id="reservar-title">
+              Reserva tu<br><span class="section-title--accent">cita</span>
+            </h2>
+            <p style="color:var(--color-gray-200); margin-top:16px; margin-bottom:32px; line-height:1.8;" class="reveal reveal--delay-2">
+              Rellena el formulario y nuestro equipo confirmará tu cita en menos de 24 horas. Sin esperas, sin sorpresas.
+            </p>
+
+            <div style="display:flex; flex-direction:column; gap:12px;" class="reveal reveal--delay-3">
+              <div style="display:flex; align-items:center; gap:12px; color:var(--color-gray-200); font-size:0.9rem;">
+                <span style="color:var(--color-green); font-weight:700;">✓</span>
+                Confirmación por SMS o email
+              </div>
+              <div style="display:flex; align-items:center; gap:12px; color:var(--color-gray-200); font-size:0.9rem;">
+                <span style="color:var(--color-green); font-weight:700;">✓</span>
+                Cancelación gratuita hasta 24h antes
+              </div>
+              <div style="display:flex; align-items:center; gap:12px; color:var(--color-gray-200); font-size:0.9rem;">
+                <span style="color:var(--color-green); font-weight:700;">✓</span>
+                Presupuesto previo sin compromiso
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal reveal--delay-1">
+            <form class="form" id="form-reserva" novalidate aria-label="Formulario de reserva de cita">
+
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label form__label--required" for="nombre">Nombre</label>
+                  <input
+                    type="text" id="nombre" name="nombre"
+                    class="form__input"
+                    placeholder="Tu nombre"
+                    required
+                    data-validate="nombre"
+                    autocomplete="given-name"
+                    aria-describedby="nombre-error"
+                  >
+                  <span class="form__error" id="nombre-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form__group">
+                  <label class="form__label form__label--required" for="telefono">Teléfono</label>
+                  <input
+                    type="tel" id="telefono" name="telefono"
+                    class="form__input"
+                    placeholder="612 345 678"
+                    required
+                    data-validate="telefono"
+                    autocomplete="tel"
+                    aria-describedby="telefono-error"
+                  >
+                  <span class="form__error" id="telefono-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label form__label--required" for="email">Correo electrónico</label>
+                <input
+                  type="email" id="email" name="email"
+                  class="form__input"
+                  placeholder="tu@email.com"
+                  required
+                  data-validate="email"
+                  autocomplete="email"
+                  aria-describedby="email-error"
+                >
+                <span class="form__error" id="email-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label form__label--required" for="matricula">Matrícula</label>
+                  <input
+                    type="text" id="matricula" name="matricula"
+                    class="form__input"
+                    placeholder="1234ABC"
+                    required
+                    data-validate="matricula"
+                    style="text-transform:uppercase;"
+                    aria-describedby="matricula-error"
+                  >
+                  <span class="form__error" id="matricula-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form__group">
+                  <label class="form__label form__label--required" for="servicio">Servicio</label>
+                  <select id="servicio" name="servicio" class="form__select" required aria-describedby="servicio-error">
+                    <option value="">Seleccionar...</option>
+                    <option value="revision">Revisión periódica</option>
+                    <option value="reparacion">Reparación</option>
+                    <option value="neumaticos">Neumáticos / Frenos</option>
+                    <option value="electrico">Sistema eléctrico</option>
+                    <option value="diagnostico">Diagnóstico</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                  <span class="form__error" id="servicio-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label form__label--required" for="fecha">Fecha preferida</label>
+                <input
+                  type="date" id="fecha" name="fecha"
+                  class="form__input"
+                  required
+                  aria-describedby="fecha-error"
+                >
+                <span class="form__error" id="fecha-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="observaciones">Observaciones</label>
+                <textarea
+                  id="observaciones" name="observaciones"
+                  class="form__textarea"
+                  placeholder="Describe brevemente el problema o lo que necesitas..."
+                  rows="4"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg" style="width:100%;">
+                Solicitar cita →
+              </button>
+
+              <div class="form__success-msg" role="alert">
+                ✓ ¡Cita solicitada correctamente! Te confirmaremos por email o teléfono en menos de 24 horas.
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIO -->
+    <section id="horario" style="padding: 80px 0; background: var(--color-black);" aria-labelledby="horario-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="horario-title">
+          📅 Horario <span class="section-title--accent">taller</span>
+        </h2>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:40px; align-items:start;">
+
+          <div class="reveal reveal--delay-1">
+            <table class="horario-table" aria-label="Horario semanal del taller">
+              <thead>
+                <tr>
+                  <th scope="col">Día</th>
+                  <th scope="col">Mañana</th>
+                  <th scope="col">Tarde</th>
+                  <th scope="col">Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lunes</td>
+                  <td>09:00 – 13:30</td>
+                  <td>15:30 – 19:00</td>
+                  <td><span class="open">Abierto</span></td>
+                </tr>
+                <tr>
+                  <td>Martes</td>
+                  <td>09:00 – 13:30</td>
+                  <td>15:30 – 19:00</td>
+                  <td><span class="open">Abierto</span></td>
+                </tr>
+                <tr>
+                  <td>Miércoles</td>
+                  <td>09:00 – 13:30</td>
+                  <td>15:30 – 19:00</td>
+                  <td><span class="open">Abierto</span></td>
+                </tr>
+                <tr>
+                  <td>Jueves</td>
+                  <td>09:00 – 13:30</td>
+                  <td>15:30 – 19:00</td>
+                  <td><span class="open">Abierto</span></td>
+                </tr>
+                <tr>
+                  <td>Viernes</td>
+                  <td>09:00 – 13:30</td>
+                  <td>15:30 – 18:00</td>
+                  <td><span class="open">Abierto</span></td>
+                </tr>
+                <tr>
+                  <td>Sábado</td>
+                  <td>09:30 – 13:00</td>
+                  <td>—</td>
+                  <td><span class="open">Abierto</span></td>
+                </tr>
+                <tr>
+                  <td>Domingo</td>
+                  <td>—</td>
+                  <td>—</td>
+                  <td><span class="closed">Cerrado</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="reveal reveal--delay-2">
+            <div style="background:var(--color-gray-800); border:1px solid rgba(217,20,20,0.2); border-radius:var(--radius-md); padding:32px;">
+              <h3 style="font-size:1.1rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:20px;">
+                🚨 Urgencias
+              </h3>
+              <p style="color:var(--color-gray-200); font-size:0.9rem; line-height:1.7; margin-bottom:20px;">
+                Para averías urgentes fuera de horario, llama a nuestro número de guardia. Disponible de lunes a sábado de 8:00 a 21:00h.
+              </p>
+              <a href="tel:+34600000000" class="btn btn--green" style="width:100%;">
+                📞 Línea urgencias
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-logo">
+            <img src="logo.png" alt="Logo M&R" class="footer__brand-logo-img">
+          </div>
+          <p class="footer__desc">Tu taller y concesionario de confianza en Valencia.</p>
+        </div>
+        <nav aria-label="Taller">
+          <p class="footer__col-title">Taller</p>
+          <ul class="footer__links">
+            <li><a href="taller.html" class="footer__link">Servicios</a></li>
+            <li><a href="#reservar" class="footer__link">Reservar cita</a></li>
+            <li><a href="#horario" class="footer__link">Horario</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Concesionario">
+          <p class="footer__col-title">Concesionario</p>
+          <ul class="footer__links">
+            <li><a href="concesionario.html" class="footer__link">Motos</a></li>
+            <li><a href="motos-nuevas.html" class="footer__link">Nuevas</a></li>
+            <li><a href="motos-segunda-mano.html" class="footer__link">Segunda mano</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="footer__col-title">Contacto</p>
+          <ul class="footer__links">
+            <li><span class="footer__link">📍 Av. Constitució, 14 — Valencia</span></li>
+            <li><a href="tel:+34961234567" class="footer__link">📞 +34 961 234 567</a></li>
+            <li><a href="mailto:info@mr-taller.es" class="footer__link">✉️ info@mr-taller.es</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2025 <span>M&amp;R Taller</span>. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

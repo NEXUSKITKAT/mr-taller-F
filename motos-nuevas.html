@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de motos nuevas — M&R Concesionario Valencia.">
+  <title>Motos Nuevas — M&R</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+  <div class="acceso-bar" role="banner" aria-label="Acceso empleados">
+    <div class="container">
+      <div class="acceso-bar__inner">
+        <span class="acceso-bar__text">Área privada</span>
+        <a href="index.html" class="acceso-bar__link">¿Eres empleado? → Acceder</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          <img src="logo.png" alt="Logo M&R" class="nav__logo-img">
+        </a>
+        <ul class="nav__menu">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="taller.html" class="nav__link">Taller</a></li>
+          <li><a href="concesionario.html" class="nav__link nav__link--active">Concesionario</a></li>
+          <li><a href="accesorios.html" class="nav__link">Accesorios</a></li>
+          <li><a href="index.html#quienes-somos" class="nav__link">Quiénes somos</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar cita</a>
+          <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html" class="breadcrumb__item">Inicio</a>
+          <span class="breadcrumb__sep" aria-hidden="true">/</span>
+          <a href="concesionario.html" class="breadcrumb__item">Concesionario</a>
+          <span class="breadcrumb__sep" aria-hidden="true">/</span>
+          <span class="breadcrumb__item breadcrumb__item--active">Motos nuevas</span>
+        </nav>
+        <p class="page-header__eyebrow">Catálogo oficial</p>
+        <h1 class="page-header__title">Motos<br><span style="color:var(--color-red)">nuevas</span></h1>
+        <p class="page-header__desc">Concesionario oficial con las mejores marcas. Financiación desde el 0% TAE.</p>
+      </div>
+    </header>
+
+    <section style="padding: 60px 0 100px;" aria-labelledby="nuevas-title">
+      <div class="container">
+
+        <h2 id="nuevas-title" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Catálogo de motos nuevas</h2>
+
+        <!-- Filtro -->
+        <div style="display:flex; gap:12px; margin-bottom:40px; flex-wrap:wrap;" role="group" aria-label="Filtrar por cilindrada">
+          <button class="btn btn--primary btn--sm" onclick="filtrarMotos(this, 'todas')" data-filter="todas">🏍️ Todas</button>
+          <button class="btn btn--outline btn--sm" onclick="filtrarMotos(this, 'a2')" data-filter="a2">🔑 Carnet A2</button>
+          <button class="btn btn--outline btn--sm" onclick="filtrarMotos(this, 'a')" data-filter="a">🏆 Carnet A</button>
+        </div>
+
+        <div class="motos-grid" id="grid-nuevas">
+
+           <article class="moto-card reveal" data-cat="a2">
+              <div class="moto-card__image-wrapper">
+                <img src="https://www.moto1pro.com/sites/default/files/honda_cb500f_2022_6.jpg" alt="Honda CB500F" class="moto-card__image" loading="lazy">
+                <div class="moto-card__overlay" aria-hidden="true"></div>
+                <span class="moto-card__badge">Nueva</span>
+              </div>
+              <div class="moto-card__body">
+                <p class="moto-card__brand">Honda</p>
+                <h3 class="moto-card__name">CB500F 2024</h3>
+                <div class="moto-card__specs">
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">⚙️</span>471cc</span>
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">⚡</span>47cv</span>
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">📏</span>A2</span>
+                </div>
+                <div class="moto-card__footer">
+                  <span class="moto-card__price">6.990 €</span>
+                  <a href="taller.html#reservar" class="btn btn--primary btn--sm">Consultar</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="moto-card reveal reveal--delay-1" data-cat="a">
+              <div class="moto-card__image-wrapper">
+                <img src="https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT07AS/2025-Yamaha-MT07AS-EU-Ice_Storm-360-Degrees-001-03_Mobile.jpg" alt="Yamaha MT-07" class="moto-card__image" loading="lazy">
+                <div class="moto-card__overlay" aria-hidden="true"></div>
+                <span class="moto-card__badge">Nueva</span>
+              </div>
+              <div class="moto-card__body">
+                <p class="moto-card__brand">Yamaha</p>
+                <h3 class="moto-card__name">MT-07 2025</h3>
+                <div class="moto-card__specs">
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">⚙️</span>689cc</span>
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">⚡</span>73cv</span>
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">📏</span>A</span>
+                </div>
+                <div class="moto-card__footer">
+                  <span class="moto-card__price">8.499 €</span>
+                  <a href="taller.html#reservar" class="btn btn--primary btn--sm">Consultar</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="moto-card reveal reveal--delay-2" data-cat="a2">
+              <div class="moto-card__image-wrapper">
+                <img src="https://motoracingburgos.net/878666-large_default/390-duke-2025-azul-moto-ktm-naked.jpg" alt="KTM Duke 390" class="moto-card__image" loading="lazy">
+                <div class="moto-card__overlay" aria-hidden="true"></div>
+                <span class="moto-card__badge">Nueva</span>
+              </div>
+              <div class="moto-card__body">
+                <p class="moto-card__brand">KTM</p>
+                <h3 class="moto-card__name">Duke 390 2025</h3>
+                <div class="moto-card__specs">
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">⚙️</span>373cc</span>
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">⚡</span>45cv</span>
+                  <span class="moto-card__spec"><span class="moto-card__spec-icon">📏</span>A2</span>
+                </div>
+                <div class="moto-card__footer">
+                  <span class="moto-card__price">5.890 €</span>
+                  <a href="taller.html#reservar" class="btn btn--primary btn--sm">Consultar</a>
+                </div>
+              </div>
+            </article>
+
+          <article class="moto-card reveal" data-cat="a">
+            <div class="moto-card__image-wrapper">
+              <img src="https://www.kawasaki.es/content/dam/products/pim/studio/Resource_320196_26ZR900S_40TGY1DRF3CG_A.jpg" alt="Kawasaki Z900" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge">Nueva</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand">Kawasaki</p>
+              <h3 class="moto-card__name">Z900 2025</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 948cc</span>
+                <span class="moto-card__spec">⚡ 125cv</span>
+                <span class="moto-card__spec">📏 A</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price">10.299 €</span>
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="moto-card reveal reveal--delay-1" data-cat="a2">
+            <div class="moto-card__image-wrapper">
+              <img src="https://www.motoplanete.com/yamaha/zoom-700px/9687-MT-03-320-2023-1000px.webp" alt="Yamaha MT-03" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge">Nueva</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand">Yamaha</p>
+              <h3 class="moto-card__name">MT-03 2025</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 321cc</span>
+                <span class="moto-card__spec">⚡ 42cv</span>
+                <span class="moto-card__spec">📏 A2</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price">5.199 €</span>
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="moto-card reveal reveal--delay-2" data-cat="a">
+            <div class="moto-card__image-wrapper">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiBD2KYQzwlWOCv1FK8C-Vvq0D3tuYA0xOmA&s" alt="Suzuki GSX-S1000" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge">Nueva</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand">Suzuki</p>
+              <h3 class="moto-card__name">GSX-S1000 2024</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 999cc</span>
+                <span class="moto-card__spec">⚡ 150cv</span>
+                <span class="moto-card__spec">📏 A</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price">13.490 €</span>
+                <a href="taller.html#reservar" class="btn btn--primary btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-logo"><img src="logo.png" alt="Logo M&R" class="footer__brand-logo-img"></div>
+          <p class="footer__desc">Tu taller y concesionario de confianza en Valencia.</p>
+        </div>
+        <nav aria-label="Taller"><p class="footer__col-title">Taller</p><ul class="footer__links"><li><a href="taller.html" class="footer__link">Servicios</a></li></ul></nav>
+        <nav aria-label="Concesionario"><p class="footer__col-title">Concesionario</p><ul class="footer__links"><li><a href="motos-nuevas.html" class="footer__link">Nuevas</a></li><li><a href="motos-segunda-mano.html" class="footer__link">Segunda mano</a></li></ul></nav>
+        <div><p class="footer__col-title">Contacto</p><ul class="footer__links"><li><span class="footer__link">📍 Av. Constitució, 14 — Valencia</span></li><li><a href="tel:+34961234567" class="footer__link">📞 +34 961 234 567</a></li><li><a href="mailto:info@mr-taller.es" class="footer__link">✉️ info@mr-taller.es</a></li></ul></div>
+      </div>
+      <div class="footer__bottom"><p class="footer__copy">&copy; 2025 <span>M&amp;R Taller</span>.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

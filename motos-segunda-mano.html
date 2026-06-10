@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Motos de segunda mano con garantía — M&R Concesionario Valencia.">
+  <title>Segunda Mano — M&R</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+  <div class="acceso-bar" role="banner" aria-label="Acceso empleados">
+    <div class="container">
+      <div class="acceso-bar__inner">
+        <span class="acceso-bar__text">Área privada</span>
+        <a href="index.html" class="acceso-bar__link">¿Eres empleado? → Acceder</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          <img src="logo.png" alt="Logo M&R" class="nav__logo-img">
+        </a>
+        <ul class="nav__menu">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="taller.html" class="nav__link">Taller</a></li>
+          <li><a href="concesionario.html" class="nav__link nav__link--active">Concesionario</a></li>
+          <li><a href="accesorios.html" class="nav__link">Accesorios</a></li>
+          <li><a href="index.html#quienes-somos" class="nav__link">Quiénes somos</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="taller.html#reservar" class="btn btn--primary btn--sm">Reservar cita</a>
+          <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html" class="breadcrumb__item">Inicio</a>
+          <span class="breadcrumb__sep" aria-hidden="true">/</span>
+          <a href="concesionario.html" class="breadcrumb__item">Concesionario</a>
+          <span class="breadcrumb__sep" aria-hidden="true">/</span>
+          <span class="breadcrumb__item breadcrumb__item--active">Segunda mano</span>
+        </nav>
+        <p class="page-header__eyebrow">Ocasión con garantía</p>
+        <h1 class="page-header__title">Segunda<br><span style="color:var(--color-green)">mano</span></h1>
+        <p class="page-header__desc">Todas revisadas por nuestros técnicos. Con garantía de 12 meses y certificado de estado.</p>
+      </div>
+    </header>
+
+    <section style="padding:60px 0 100px;" aria-labelledby="segunda-title">
+      <div class="container">
+
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:40px;">
+          <div>
+            <h2 class="section-title reveal" id="segunda-title">
+              Stock de <span style="color:var(--color-green)">ocasión</span>
+            </h2>
+            <p style="color:var(--color-gray-200); font-size:0.875rem; margin-top:8px;" class="reveal reveal--delay-1">
+              Todas las motos incluyen: revisión completa, ITV pasada y garantía de 12 meses.
+            </p>
+          </div>
+          <div style="display:flex; gap:8px;" class="reveal reveal--delay-2">
+            <span style="background:rgba(0,232,0,0.1); border:1px solid var(--color-green); color:var(--color-green); padding:8px 16px; border-radius:4px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">
+              ✓ Revisadas
+            </span>
+            <span style="background:rgba(0,232,0,0.1); border:1px solid var(--color-green); color:var(--color-green); padding:8px 16px; border-radius:4px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">
+              ✓ Garantía 12m
+            </span>
+          </div>
+        </div>
+
+        <div class="motos-grid">
+
+          <article class="moto-card reveal">
+            <div class="moto-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1594495006321-6a235aa9c761?w=600&q=80" alt="Kawasaki Z650" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge moto-card__badge--green">Ocasión</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand moto-card__brand--green">Kawasaki</p>
+              <h3 class="moto-card__name">Z650 2021</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 649cc</span>
+                <span class="moto-card__spec">🛣️ 18.400 km</span>
+                <span class="moto-card__spec">📅 2021</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price moto-card__price--green">5.200 €</span>
+                <a href="taller.html#reservar" class="btn btn--green btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="moto-card reveal reveal--delay-1">
+            <div class="moto-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1603465835274-19668cf946ac?w=600&q=80" alt="BMW G310R" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge moto-card__badge--green">Ocasión</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand moto-card__brand--green">BMW</p>
+              <h3 class="moto-card__name">G310R 2022</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 313cc</span>
+                <span class="moto-card__spec">🛣️ 9.700 km</span>
+                <span class="moto-card__spec">📅 2022</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price moto-card__price--green">4.450 €</span>
+                <a href="taller.html#reservar" class="btn btn--green btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="moto-card reveal reveal--delay-2">
+            <div class="moto-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1661245099917-14dfe0343b2e?w=600&q=80" alt="Suzuki GSX-S750" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge moto-card__badge--green">Ocasión</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand moto-card__brand--green">Suzuki</p>
+              <h3 class="moto-card__name">GSX-S750 2020</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 749cc</span>
+                <span class="moto-card__spec">🛣️ 24.500 km</span>
+                <span class="moto-card__spec">📅 2020</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price moto-card__price--green">6.300 €</span>
+                <a href="taller.html#reservar" class="btn btn--green btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="moto-card reveal">
+            <div class="moto-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1603465833905-a768ea8187b4?w=600&q=80" alt="Honda CBR500R" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge moto-card__badge--green">Ocasión</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand moto-card__brand--green">Honda</p>
+              <h3 class="moto-card__name">CBR500R 2022</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 471cc</span>
+                <span class="moto-card__spec">🛣️ 11.200 km</span>
+                <span class="moto-card__spec">📅 2022</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price moto-card__price--green">5.800 €</span>
+                <a href="taller.html#reservar" class="btn btn--green btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="moto-card reveal reveal--delay-1">
+            <div class="moto-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1694612976980-7d2384636cd1?w=600&q=80" alt="Triumph Street Triple" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge moto-card__badge--green">Ocasión</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand moto-card__brand--green">Triumph</p>
+              <h3 class="moto-card__name">Street Triple 765 2019</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 765cc</span>
+                <span class="moto-card__spec">🛣️ 33.000 km</span>
+                <span class="moto-card__spec">📅 2019</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price moto-card__price--green">7.900 €</span>
+                <a href="taller.html#reservar" class="btn btn--green btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="moto-card reveal reveal--delay-2">
+            <div class="moto-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1569564263087-78250d9c7537?w=600&q=80" alt="Ducati Monster 937" class="moto-card__image" loading="lazy">
+              <div class="moto-card__overlay" aria-hidden="true"></div>
+              <span class="moto-card__badge moto-card__badge--green">Ocasión</span>
+            </div>
+            <div class="moto-card__body">
+              <p class="moto-card__brand moto-card__brand--green">Ducati</p>
+              <h3 class="moto-card__name">Monster 937 2021</h3>
+              <div class="moto-card__specs">
+                <span class="moto-card__spec">⚙️ 937cc</span>
+                <span class="moto-card__spec">🛣️ 14.800 km</span>
+                <span class="moto-card__spec">📅 2021</span>
+              </div>
+              <div class="moto-card__footer">
+                <span class="moto-card__price moto-card__price--green">10.500 €</span>
+                <a href="taller.html#reservar" class="btn btn--green btn--sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-logo"><img src="logo.png" alt="Logo M&R" class="footer__brand-logo-img"></div>
+          <p class="footer__desc">Tu taller y concesionario de confianza en Valencia.</p>
+        </div>
+        <nav aria-label="Taller"><p class="footer__col-title">Taller</p><ul class="footer__links"><li><a href="taller.html" class="footer__link">Servicios</a></li></ul></nav>
+        <nav aria-label="Concesionario"><p class="footer__col-title">Concesionario</p><ul class="footer__links"><li><a href="motos-nuevas.html" class="footer__link">Nuevas</a></li><li><a href="motos-segunda-mano.html" class="footer__link">Segunda mano</a></li></ul></nav>
+        <div><p class="footer__col-title">Contacto</p><ul class="footer__links"><li><span class="footer__link">📍 Av. Constitució, 14 — Valencia</span></li><li><a href="tel:+34961234567" class="footer__link">📞 +34 961 234 567</a></li><li><a href="mailto:info@mr-taller.es" class="footer__link">✉️ info@mr-taller.es</a></li></ul></div>
+      </div>
+      <div class="footer__bottom"><p class="footer__copy">&copy; 2025 <span>M&amp;R Taller</span>.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
